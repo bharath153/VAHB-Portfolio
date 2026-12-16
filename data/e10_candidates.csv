@@ -1,0 +1,5 @@
+window_ms,threshold_mps,healthy_occupancy_pct,slow_ramp_occupancy_pct,fast_ramp_occupancy_pct
+100,0.25,49.096667,76.4375,98.8375
+100,0.75,1.788333,23.8750,77.3750
+200,0.25,9.481667,90.2500,98.4625
+200,0.75,0.001667,6.2125,89.5500

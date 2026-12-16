@@ -1,0 +1,5 @@
+window_ms,noise_1_occupancy_pct,noise_2_occupancy_pct,input_8bit_occupancy_pct
+10,28.8733333333,79.0841666667,15.3166666667
+50,0,18.6133333333,16.8833333333
+100,0,0.805,18.7
+200,0,0,22.1
